@@ -1,0 +1,413 @@
+{
+  "small_bedroom": {
+    "name": "Small Bedroom",
+    "dimensions": {
+      "length": 12.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    "room_type": "bedroom",
+    "flooring_type": "carpet",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "minimalist",
+    "color_palette": {
+      "primary": "#F5F5F5",
+      "secondary": "#E8E8E8",
+      "accent": "#A8DADC"
+    },
+    "features": ["closet", "window"],
+    "furniture": [
+      {
+        "name": "Queen Bed",
+        "length": 6.5,
+        "width": 5.0,
+        "x": 2.5,
+        "y": 2.5
+      },
+      {
+        "name": "Nightstand",
+        "length": 2.0,
+        "width": 1.5,
+        "x": 1.0,
+        "y": 4.0
+      },
+      {
+        "name": "Dresser",
+        "length": 4.0,
+        "width": 2.0,
+        "x": 7.0,
+        "y": 1.0
+      }
+    ]
+  },
+  "master_bedroom": {
+    "name": "Master Bedroom",
+    "dimensions": {
+      "length": 16.0,
+      "width": 14.0,
+      "height": 9.0
+    },
+    "room_type": "bedroom",
+    "flooring_type": "hardwood",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "traditional",
+    "color_palette": {
+      "primary": "#8B7355",
+      "secondary": "#F5DEB3",
+      "accent": "#CD853F"
+    },
+    "features": ["walk_in_closet", "ensuite_bathroom", "ceiling_fan"],
+    "furniture": [
+      {
+        "name": "King Bed",
+        "length": 7.0,
+        "width": 6.5,
+        "x": 4.5,
+        "y": 3.5
+      },
+      {
+        "name": "Nightstand Left",
+        "length": 2.0,
+        "width": 1.5,
+        "x": 2.0,
+        "y": 5.0
+      },
+      {
+        "name": "Nightstand Right",
+        "length": 2.0,
+        "width": 1.5,
+        "x": 12.0,
+        "y": 5.0
+      },
+      {
+        "name": "Dresser",
+        "length": 5.0,
+        "width": 2.0,
+        "x": 1.0,
+        "y": 1.0
+      },
+      {
+        "name": "Bench",
+        "length": 4.0,
+        "width": 1.5,
+        "x": 6.0,
+        "y": 11.0
+      }
+    ]
+  },
+  "modern_living_room": {
+    "name": "Modern Living Room",
+    "dimensions": {
+      "length": 20.0,
+      "width": 16.0,
+      "height": 9.0
+    },
+    "room_type": "living_room",
+    "flooring_type": "hardwood",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "modern",
+    "color_palette": {
+      "primary": "#2C3E50",
+      "secondary": "#ECF0F1",
+      "accent": "#3498DB"
+    },
+    "features": ["fireplace", "recessed_lighting", "large_windows"],
+    "furniture": [
+      {
+        "name": "Sectional Sofa",
+        "length": 9.0,
+        "width": 3.5,
+        "x": 5.0,
+        "y": 6.0
+      },
+      {
+        "name": "Coffee Table",
+        "length": 4.0,
+        "width": 2.5,
+        "x": 8.0,
+        "y": 3.0
+      },
+      {
+        "name": "TV Stand",
+        "length": 6.0,
+        "width": 1.5,
+        "x": 7.0,
+        "y": 13.5
+      },
+      {
+        "name": "Accent Chair",
+        "length": 3.0,
+        "width": 3.0,
+        "x": 15.0,
+        "y": 6.0
+      },
+      {
+        "name": "Side Table",
+        "length": 2.0,
+        "width": 2.0,
+        "x": 16.5,
+        "y": 3.0
+      }
+    ]
+  },
+  "cozy_living_room": {
+    "name": "Cozy Living Room",
+    "dimensions": {
+      "length": 15.0,
+      "width": 12.0,
+      "height": 8.5
+    },
+    "room_type": "living_room",
+    "flooring_type": "laminate",
+    "wall_finish": "paint",
+    "ceiling_type": "textured",
+    "design_style": "traditional",
+    "color_palette": {
+      "primary": "#A0826D",
+      "secondary": "#F4E8D8",
+      "accent": "#D4A574"
+    },
+    "features": ["bay_window", "crown_molding"],
+    "furniture": [
+      {
+        "name": "Sofa",
+        "length": 7.0,
+        "width": 3.0,
+        "x": 4.0,
+        "y": 4.5
+      },
+      {
+        "name": "Loveseat",
+        "length": 5.0,
+        "width": 3.0,
+        "x": 1.5,
+        "y": 1.0
+      },
+      {
+        "name": "Coffee Table",
+        "length": 3.5,
+        "width": 2.0,
+        "x": 5.5,
+        "y": 2.0
+      },
+      {
+        "name": "Bookshelf",
+        "length": 3.0,
+        "width": 1.0,
+        "x": 11.0,
+        "y": 1.0
+      }
+    ]
+  },
+  "modern_kitchen": {
+    "name": "Modern Kitchen",
+    "dimensions": {
+      "length": 18.0,
+      "width": 12.0,
+      "height": 9.0
+    },
+    "room_type": "kitchen",
+    "flooring_type": "tile",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "modern",
+    "color_palette": {
+      "primary": "#FFFFFF",
+      "secondary": "#34495E",
+      "accent": "#95A5A6"
+    },
+    "features": ["island", "pantry", "under_cabinet_lighting", "stainless_appliances"],
+    "furniture": []
+  },
+  "home_office": {
+    "name": "Home Office",
+    "dimensions": {
+      "length": 12.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    "room_type": "office",
+    "flooring_type": "laminate",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "contemporary",
+    "color_palette": {
+      "primary": "#455A64",
+      "secondary": "#ECEFF1",
+      "accent": "#00BCD4"
+    },
+    "features": ["built_in_shelving", "window"],
+    "furniture": [
+      {
+        "name": "Desk",
+        "length": 6.0,
+        "width": 3.0,
+        "x": 1.0,
+        "y": 1.0
+      },
+      {
+        "name": "Office Chair",
+        "length": 2.5,
+        "width": 2.5,
+        "x": 3.0,
+        "y": 1.5
+      },
+      {
+        "name": "Bookshelf",
+        "length": 4.0,
+        "width": 1.0,
+        "x": 7.0,
+        "y": 1.0
+      },
+      {
+        "name": "Filing Cabinet",
+        "length": 1.5,
+        "width": 2.0,
+        "x": 9.0,
+        "y": 7.0
+      }
+    ]
+  },
+  "luxury_bathroom": {
+    "name": "Luxury Master Bathroom",
+    "dimensions": {
+      "length": 14.0,
+      "width": 10.0,
+      "height": 9.0
+    },
+    "room_type": "bathroom",
+    "flooring_type": "tile",
+    "wall_finish": "tile",
+    "ceiling_type": "standard_paint",
+    "design_style": "modern",
+    "color_palette": {
+      "primary": "#E8E8E8",
+      "secondary": "#FFFFFF",
+      "accent": "#607D8B"
+    },
+    "features": ["double_vanity", "separate_shower", "soaking_tub", "heated_floor"],
+    "furniture": []
+  },
+  "guest_bedroom": {
+    "name": "Guest Bedroom",
+    "dimensions": {
+      "length": 11.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    "room_type": "bedroom",
+    "flooring_type": "carpet",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "scandinavian",
+    "color_palette": {
+      "primary": "#FFFFFF",
+      "secondary": "#F0F0F0",
+      "accent": "#A8DADC"
+    },
+    "features": ["closet", "window"],
+    "furniture": [
+      {
+        "name": "Full Bed",
+        "length": 6.0,
+        "width": 4.5,
+        "x": 2.5,
+        "y": 3.0
+      },
+      {
+        "name": "Nightstand",
+        "length": 1.5,
+        "width": 1.5,
+        "x": 1.0,
+        "y": 4.0
+      },
+      {
+        "name": "Small Dresser",
+        "length": 3.0,
+        "width": 1.5,
+        "x": 7.0,
+        "y": 1.0
+      }
+    ]
+  },
+  "dining_room": {
+    "name": "Formal Dining Room",
+    "dimensions": {
+      "length": 14.0,
+      "width": 12.0,
+      "height": 9.0
+    },
+    "room_type": "dining_room",
+    "flooring_type": "hardwood",
+    "wall_finish": "paint",
+    "ceiling_type": "coffered",
+    "design_style": "traditional",
+    "color_palette": {
+      "primary": "#7B6043",
+      "secondary": "#E8D5C4",
+      "accent": "#A67C52"
+    },
+    "features": ["chandelier", "wainscoting", "crown_molding"],
+    "furniture": [
+      {
+        "name": "Dining Table",
+        "length": 8.0,
+        "width": 4.0,
+        "x": 3.0,
+        "y": 4.0
+      },
+      {
+        "name": "Buffet",
+        "length": 5.0,
+        "width": 2.0,
+        "x": 1.0,
+        "y": 1.0
+      }
+    ]
+  },
+  "kids_bedroom": {
+    "name": "Kids Bedroom",
+    "dimensions": {
+      "length": 12.0,
+      "width": 11.0,
+      "height": 8.0
+    },
+    "room_type": "bedroom",
+    "flooring_type": "laminate",
+    "wall_finish": "paint",
+    "ceiling_type": "standard_paint",
+    "design_style": "bohemian",
+    "color_palette": {
+      "primary": "#FFB6C1",
+      "secondary": "#FFF8DC",
+      "accent": "#87CEEB"
+    },
+    "features": ["closet", "play_area"],
+    "furniture": [
+      {
+        "name": "Twin Bed",
+        "length": 6.5,
+        "width": 3.5,
+        "x": 1.0,
+        "y": 1.0
+      },
+      {
+        "name": "Desk",
+        "length": 4.0,
+        "width": 2.0,
+        "x": 7.0,
+        "y": 1.0
+      },
+      {
+        "name": "Toy Storage",
+        "length": 3.0,
+        "width": 1.5,
+        "x": 8.0,
+        "y": 8.0
+      }
+    ]
+  }
+}

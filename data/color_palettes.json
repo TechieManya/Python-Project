@@ -1,0 +1,182 @@
+{
+  "modern": {
+    "name": "Modern Elegance",
+    "primary": "#2C3E50",
+    "secondary": "#ECF0F1",
+    "accent": "#3498DB",
+    "trim": "#FFFFFF",
+    "description": "Clean lines with sophisticated neutrals and cool blue accents",
+    "best_for": ["living_room", "office", "bathroom"]
+  },
+  "traditional": {
+    "name": "Classic Traditional",
+    "primary": "#8B4513",
+    "secondary": "#F5DEB3",
+    "accent": "#CD853F",
+    "trim": "#FFFAF0",
+    "description": "Warm, timeless colors with rich wood tones",
+    "best_for": ["bedroom", "dining_room", "living_room"]
+  },
+  "minimalist": {
+    "name": "Pure Minimalist",
+    "primary": "#FFFFFF",
+    "secondary": "#F5F5F5",
+    "accent": "#000000",
+    "trim": "#FFFFFF",
+    "description": "Monochromatic simplicity with clean white spaces",
+    "best_for": ["bedroom", "office", "bathroom"]
+  },
+  "industrial": {
+    "name": "Urban Industrial",
+    "primary": "#4A4A4A",
+    "secondary": "#D3D3D3",
+    "accent": "#FF6B35",
+    "trim": "#2C2C2C",
+    "description": "Raw, edgy aesthetics with metallic and concrete tones",
+    "best_for": ["office", "living_room", "basement"]
+  },
+  "scandinavian": {
+    "name": "Scandinavian Light",
+    "primary": "#FFFFFF",
+    "secondary": "#E8E8E8",
+    "accent": "#A8DADC",
+    "trim": "#F8F8F8",
+    "description": "Bright, airy spaces with soft pastel accents",
+    "best_for": ["bedroom", "living_room", "kitchen"]
+  },
+  "bohemian": {
+    "name": "Bohemian Spirit",
+    "primary": "#E07A5F",
+    "secondary": "#F4F1DE",
+    "accent": "#3D405B",
+    "trim": "#F2CC8F",
+    "description": "Eclectic mix of warm terracotta and earthy neutrals",
+    "best_for": ["bedroom", "living_room", "office"]
+  },
+  "rustic": {
+    "name": "Rustic Charm",
+    "primary": "#8B7355",
+    "secondary": "#D2B48C",
+    "accent": "#654321",
+    "trim": "#F5DEB3",
+    "description": "Natural wood tones with warm, earthy colors",
+    "best_for": ["living_room", "dining_room", "kitchen"]
+  },
+  "contemporary": {
+    "name": "Contemporary Chic",
+    "primary": "#34495E",
+    "secondary": "#95A5A6",
+    "accent": "#E74C3C",
+    "trim": "#ECF0F1",
+    "description": "Bold contrasts with sophisticated gray tones",
+    "best_for": ["living_room", "office", "dining_room"]
+  },
+  "coastal": {
+    "name": "Coastal Breeze",
+    "primary": "#87CEEB",
+    "secondary": "#F0F8FF",
+    "accent": "#20B2AA",
+    "trim": "#FFFFFF",
+    "description": "Light blues and whites inspired by the ocean",
+    "best_for": ["bedroom", "bathroom", "living_room"]
+  },
+  "farmhouse": {
+    "name": "Modern Farmhouse",
+    "primary": "#F5F5DC",
+    "secondary": "#FFFFFF",
+    "accent": "#708090",
+    "trim": "#FFFFF0",
+    "description": "Soft neutrals with rustic charm and modern touches",
+    "best_for": ["kitchen", "dining_room", "living_room"]
+  },
+  "mediterranean": {
+    "name": "Mediterranean Sun",
+    "primary": "#D4A574",
+    "secondary": "#FFF8DC",
+    "accent": "#4682B4",
+    "trim": "#F5DEB3",
+    "description": "Warm terracotta and sandy beiges with blue accents",
+    "best_for": ["living_room", "dining_room", "bedroom"]
+  },
+  "art_deco": {
+    "name": "Art Deco Glamour",
+    "primary": "#000000",
+    "secondary": "#FFD700",
+    "accent": "#C0C0C0",
+    "trim": "#FFFFFF",
+    "description": "Bold black and gold with metallic sophistication",
+    "best_for": ["dining_room", "bathroom", "living_room"]
+  },
+  "tropical": {
+    "name": "Tropical Paradise",
+    "primary": "#228B22",
+    "secondary": "#FFFACD",
+    "accent": "#FF6347",
+    "trim": "#F5FFFA",
+    "description": "Vibrant greens and tropical colors",
+    "best_for": ["bedroom", "living_room", "bathroom"]
+  },
+  "zen": {
+    "name": "Zen Tranquility",
+    "primary": "#8FBC8F",
+    "secondary": "#F5F5DC",
+    "accent": "#2F4F4F",
+    "trim": "#FFFFF0",
+    "description": "Peaceful greens and natural earth tones",
+    "best_for": ["bedroom", "bathroom", "office"]
+  },
+  "vintage": {
+    "name": "Vintage Romance",
+    "primary": "#D8BFD8",
+    "secondary": "#FFF0F5",
+    "accent": "#BC8F8F",
+    "trim": "#FFFAF0",
+    "description": "Soft pastels with romantic vintage appeal",
+    "best_for": ["bedroom", "dining_room", "living_room"]
+  },
+  "eclectic": {
+    "name": "Eclectic Mix",
+    "primary": "#FF69B4",
+    "secondary": "#F0E68C",
+    "accent": "#4B0082",
+    "trim": "#FFFFFF",
+    "description": "Bold, playful colors that mix and match",
+    "best_for": ["office", "bedroom", "living_room"]
+  },
+  "neutral_warm": {
+    "name": "Warm Neutrals",
+    "primary": "#C9A676",
+    "secondary": "#F5E6D3",
+    "accent": "#A0826D",
+    "trim": "#FFFEF0",
+    "description": "Cozy beiges and warm tan tones",
+    "best_for": ["bedroom", "living_room", "dining_room"]
+  },
+  "neutral_cool": {
+    "name": "Cool Neutrals",
+    "primary": "#B0C4DE",
+    "secondary": "#F0F8FF",
+    "accent": "#708090",
+    "trim": "#F8F8FF",
+    "description": "Sophisticated grays with cool undertones",
+    "best_for": ["office", "bathroom", "living_room"]
+  },
+  "monochrome_gray": {
+    "name": "Monochrome Gray",
+    "primary": "#808080",
+    "secondary": "#D3D3D3",
+    "accent": "#2F4F4F",
+    "trim": "#F5F5F5",
+    "description": "Elegant shades of gray from light to dark",
+    "best_for": ["office", "living_room", "bedroom"]
+  },
+  "earthy": {
+    "name": "Earth Tones",
+    "primary": "#8B6F47",
+    "secondary": "#D2B48C",
+    "accent": "#556B2F",
+    "trim": "#F5E6D3",
+    "description": "Natural browns and greens inspired by nature",
+    "best_for": ["living_room", "office", "bedroom"]
+  }
+}

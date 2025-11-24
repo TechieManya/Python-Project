@@ -1,0 +1,32 @@
+{
+  "name": "bed",
+  "dimensions": {
+    "length": 45.7,
+    "width": 43.8,
+    "height": 155.0
+  },
+  "room_type": "",
+  "flooring_type": null,
+  "wall_finish": null,
+  "ceiling_type": null,
+  "design_style": null,
+  "color_palette": {},
+  "features": [],
+  "furniture": [],
+  "costs": {
+    "materials": {},
+    "labor": {},
+    "material_total": 0,
+    "labor_total": 0,
+    "grand_total": 0.0
+  },
+  "areas": {
+    "floor": 2001.66,
+    "walls": 27745.0,
+    "ceiling": 2001.66,
+    "total_surface": 31748.32
+  },
+  "volume": 310257.3,
+  "created_at": "2025-11-24T19:32:54.695317",
+  "last_modified": "2025-11-24T19:32:54.695324"
+}
